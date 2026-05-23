@@ -1,0 +1,19 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "category": "redstone",
+    "pattern": [
+        "PiP",
+        "SRS",
+        "PcP"
+    ],
+    "key": {
+        "P": "#minecraft:planks",
+        "i": "#c:ingots/iron",
+        "S": "#c:cobblestones",
+        "R": "minecraft:breeze_rod",
+        "c": "#c:ingots/copper"
+    },
+    "result": {
+        "id": "prbarrel:breeze_pressurized_barrel"
+    }
+}

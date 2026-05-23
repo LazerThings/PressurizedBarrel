@@ -1,0 +1,20 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "category": "redstone",
+    "pattern": [
+        "PiP",
+        "SrS",
+        "PsP"
+    ],
+    "key": {
+        "P": { "tag": "minecraft:planks" },
+        "i": { "tag": "c:ingots/iron" },
+        "S": { "tag": "c:cobblestones" },
+        "r": { "tag": "c:dusts/redstone" },
+        "s": { "tag": "minecraft:wooden_slabs" }
+    },
+    "result": {
+        "id": "prbarrel:pressurized_barrel",
+        "count": 1
+    }
+}

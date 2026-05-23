@@ -1,0 +1,7 @@
+{
+    "replace": false,
+    "values": [
+        "prbarrel:pressurized_barrel",
+        "prbarrel:breeze_pressurized_barrel"
+    ]
+}

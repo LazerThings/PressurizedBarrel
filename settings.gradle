@@ -1,0 +1,17 @@
+pluginManagement {
+    repositories {
+        mavenCentral()
+        gradlePluginPortal()
+        maven { url = 'https://maven.neoforged.net/releases' }
+    }
+}
+
+plugins {
+    id 'org.gradle.toolchains.foojay-resolver-convention' version '0.8.0'
+}
+
+rootProject.name = 'pressurizedbarrel'
+
+include 'mc-1.21.1', 'mc-26.1'
+project(':mc-1.21.1').projectDir = file('1.21.1')
+project(':mc-26.1').projectDir = file('26.1')

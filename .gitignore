@@ -1,0 +1,30 @@
+# gradle
+.gradle/
+build/
+out/
+classes/
+src/generated/
+
+# eclipse
+*.launch
+
+# idea
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# vscode
+.settings/
+.vscode/
+bin/
+.classpath
+.project
+
+# macOS
+.DS_Store
+
+# fabric-loom / forge runs
+run/
+runs/
+logs/

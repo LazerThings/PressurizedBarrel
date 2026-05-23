@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "prbarrel:block/pressurized_barrel",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -2313293
+      }
+    ]
+  }
+}
